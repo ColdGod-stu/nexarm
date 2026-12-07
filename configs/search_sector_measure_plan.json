@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "purpose": "默认0/±15度九位姿搜索与可选±30度边界位姿的真机测量。只验证实到与可见性，不自动写入生产搜索表。",
+  "target": {
+    "id": 190,
+    "tag_mm": 48.0
+  },
+  "sector": {
+    "planned_azimuth_min_deg": -30,
+    "planned_azimuth_max_deg": 30,
+    "order": "center_out",
+    "warning": "planned azimuth is command geometry, not measured camera coverage; 2026-11-16 measured real j1 is approximately the negative of command atan2(y,x)"
+  },
+  "poses": [
+    {
+      "name": "z150_p-15_a0",
+      "planned_azimuth_deg": 0,
+      "command": [200, 0, 150, -15, 0, -95],
+      "approved_for_measurement": true,
+      "evidence": "2026-11-16真机：ID1在该姿态5/5命中；补回高视野层。"
+    },
+    {
+      "name": "z150_p-15_a-15",
+      "planned_azimuth_deg": -15,
+      "command": [193, -52, 150, -15, 0, -95],
+      "approved_for_measurement": true,
+      "evidence": "与已逐点验证的扇形方位组合；只作为搜索观测，不据此推断抓取可达。"
+    },
+    {
+      "name": "z150_p-15_a+15",
+      "planned_azimuth_deg": 15,
+      "command": [193, 52, 150, -15, 0, -95],
+      "approved_for_measurement": true,
+      "evidence": "与已逐点验证的扇形方位组合；只作为搜索观测，不据此推断抓取可达。"
+    },
+    {
+      "name": "z150_p-15_a-30_wide",
+      "planned_azimuth_deg": -30,
+      "command": [173, -100, 150, -15, 0, -95],
+      "approved_for_measurement": true,
+      "evidence": "高视野扇形边界候选，只批准真机搜索观测。"
+    },
+    {
+      "name": "z150_p-15_a+30_wide",
+      "planned_azimuth_deg": 30,
+      "command": [173, 100, 150, -15, 0, -95],
+      "approved_for_measurement": true,
+      "evidence": "高视野扇形边界候选，只批准真机搜索观测。"
+    },
+    {
+      "name": "z175_p-15_a0",
+      "planned_azimuth_deg": 0,
+      "command": [200, 0, 175, -15, 0, -95],
+      "approved_for_measurement": true,
+      "evidence": "该中心位姿于2026-11-16真机稳定到达且ID190命中8/8。"
+    },
+    {
+      "name": "z175_p-15_a-15",
+      "planned_azimuth_deg": -15,
+      "command": [193, -52, 175, -15, 0, -95],
+      "approved_for_measurement": true,
+      "evidence": "命令坐标位于既有真机测得安全包络内；仅批准逐点测量，尚无覆盖结论。"
+    },
+    {
+      "name": "z175_p-15_a+15",
+      "planned_azimuth_deg": 15,
+      "command": [193, 52, 175, -15, 0, -95],
+      "approved_for_measurement": true,
+      "evidence": "命令坐标位于既有真机测得安全包络内；仅批准逐点测量，尚无覆盖结论。"
+    },
+    {
+      "name": "z175_p-15_a-30_wide",
+      "planned_azimuth_deg": -30,
+      "command": [173, -100, 175, -15, 0, -95],
+      "approved_for_measurement": true,
+      "evidence": "命令坐标位于既有真机测得安全包络内；扇形边界点只批准真机测量。"
+    },
+    {
+      "name": "z175_p-15_a+30_wide",
+      "planned_azimuth_deg": 30,
+      "command": [173, 100, 175, -15, 0, -95],
+      "approved_for_measurement": true,
+      "evidence": "命令坐标位于既有真机测得安全包络内；扇形边界点只批准真机测量。"
+    },
+    {
+      "name": "z200_p-30_a0",
+      "planned_azimuth_deg": 0,
+      "command": [200, 0, 200, -30, 0, -95],
+      "approved_for_measurement": true,
+      "evidence": "该中心位姿于2026-11-16真机稳定到达且ID190命中8/8。"
+    },
+    {
+      "name": "z200_p-30_a-15",
+      "planned_azimuth_deg": -15,
+      "command": [193, -52, 200, -30, 0, -95],
+      "approved_for_measurement": true,
+      "evidence": "使用中心实测有效的第二观察层；侧向组合只批准真机测量。"
+    },
+    {
+      "name": "z200_p-30_a+15",
+      "planned_azimuth_deg": 15,
+      "command": [193, 52, 200, -30, 0, -95],
+      "approved_for_measurement": true,
+      "evidence": "使用中心实测有效的第二观察层；侧向组合只批准真机测量。"
+    },
+    {
+      "name": "z200_p-30_a-30_wide",
+      "planned_azimuth_deg": -30,
+      "command": [173, -100, 200, -30, 0, -95],
+      "approved_for_measurement": true,
+      "evidence": "使用中心实测有效的第二观察层；扇形边界组合只批准真机测量。"
+    },
+    {
+      "name": "z200_p-30_a+30_wide",
+      "planned_azimuth_deg": 30,
+      "command": [173, 100, 200, -30, 0, -95],
+      "approved_for_measurement": true,
+      "evidence": "使用中心实测有效的第二观察层；扇形边界组合只批准真机测量。"
+    }
+  ]
+}

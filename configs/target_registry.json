@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "tag_family": "tag36h11",
+  "locked_target_ids": [1, 32, 190],
+  "execution_order": "ascending_tag_id",
+  "size_convention": "tag_mm is the detected outer marker/black-border edge length used by PnP",
+  "targets": {
+    "1": {
+      "enabled": true,
+      "object_type": "bottle",
+      "tag_mm": 16.0,
+      "place_corner": "左后",
+      "grasp_profile": "bottle_v1",
+      "evidence": "Existing validated project configuration for ID1."
+    },
+    "32": {
+      "enabled": true,
+      "object_type": "bag",
+      "tag_mm": 23.0,
+      "place_corner": "右后",
+      "grasp_profile": "bag_v1",
+      "evidence": "Existing validated project configuration for ID32."
+    },
+    "190": {
+      "enabled": true,
+      "object_type": "bottle",
+      "tag_mm": 48.0,
+      "printed_inner_square_mm": 32.0,
+      "place_corner": "左前",
+      "grasp_profile": "bottle_v1",
+      "evidence": "User physical measurement on 2026-11-16: outer black frame 48mm, inner square 32mm. PnP uses outer detected marker edge."
+    }
+  }
+}
